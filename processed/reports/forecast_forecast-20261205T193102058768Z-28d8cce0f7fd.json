@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-05T19:31:02.058768+00:00",
+  "metadata": {
+    "analysis_timestamp": "2026-12-05T19:31:02.058768+00:00",
+    "asset": "BTC",
+    "candles_analyzed": 1037,
+    "forecast_horizon_days": 7,
+    "forecast_id": "BTC-20261205T193102-7D-heuristic-v1",
+    "forecast_timestamp": "2026-12-05T19:31:02.058768+00:00",
+    "model_version": "heuristic-v1",
+    "sources": [
+      "kraken"
+    ],
+    "statistically_calibrated": false
+  },
+  "payload": {
+    "forecast": {
+      "analysis_timestamp": "2026-12-05T19:31:02.058768+00:00",
+      "asset": "BTC",
+      "confidence_score": 62.04,
+      "forecast_horizon": {
+        "days": 7,
+        "end": "2026-12-12T19:31:02.058768+00:00",
+        "start": "2026-12-05T19:31:02.058768+00:00"
+      },
+      "forecast_id": "BTC-20261205T193102-7D-heuristic-v1",
+      "forecast_timestamp": "2026-12-05T19:31:02.058768+00:00",
+      "influencing_factors": [
+        {
+          "component": "structure",
+          "direction": "BEARISH",
+          "score": -100.0
+        },
+        {
+          "component": "zones",
+          "direction": "BEARISH",
+          "score": -60.0
+        },
+        {
+          "component": "trend",
+          "direction": "BEARISH",
+          "score": -54.9895
+        },
+        {
+          "component": "regime",
+          "direction": "BEARISH",
+          "score": -50.0
+        },
+        {
+          "component": "liquidity",
+          "direction": "BULLISH",
+          "score": 40.0
+        }
+      ],
+      "input_metadata": {
+        "agreement_ratio": 0.8,
+        "candles_analyzed": 1037,
+        "confluence_score": -51.9968,
+        "sources": [
+          "kraken"
+        ]
+      },
+      "last_candle_close_time": "2026-12-05T19:00:00+00:00",
+      "limitations": [
+        "Probabilities are heuristic estimates, not statistically calibrated probabilities.",
+        "Forecasts are estimates and do not guarantee future market outcomes.",
+        "Forecast quality requires evaluation against completed market outcomes.",
+        "This engine does not generate trading orders.",
+        "This engine does not execute trades.",
+        "This engine does not persist or overwrite forecast history."
+      ],
+      "market_condition": {
+        "direction": "BEARISH",
+        "regime": "TRENDING",
+        "trend_strength": "STRONG"
+      },
+      "market_price": 43518.7,
+      "model": {
+        "method": "weighted_confluence_heuristic",
+        "name": "Bitcoin Heuristic Forecast Engine",
+        "statistically_calibrated": false,
+        "version": "heuristic-v1"
+      },
+      "probabilities": {
+        "BEARISH": 50.47,
+        "BULLISH": 23.85,
+        "NEUTRAL": 25.68
+      },
+      "risk_factors": [
+        "Market conditions can change during the forecast horizon."
+      ],
+      "status": "SUCCESS"
+    },
+    "interpretation_notice": "Forecast probabilities are heuristic estimates and are not statistically calibrated unless explicitly established by independent evaluation."
+  },
+  "report_id": "forecast-20261205T193102058768Z-28d8cce0f7fd",
+  "report_type": "forecast",
+  "schema_version": 1,
+  "source": "forecast.engine",
+  "status": "SUCCESS"
+}
